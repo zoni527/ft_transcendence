@@ -2,6 +2,25 @@ _This project has been created as part of the 42 curriculum by bgazur, lsurco-t,
 
 # ft_transcendence
 
+## Summary
+
+**Rise** is a recipe-sharing web app, built by a team of four as the final group
+project of the Hive Helsinki (42) curriculum.
+
+- **Stack:** React + TypeScript (Vite) · Go (gin, pgx) · PostgreSQL · nginx HTTPS
+  reverse proxy · Docker Compose
+- **Features:** email and Google sign-in · roles (user, chef, developer, admin) ·
+  recipe search, filters and infinite scroll · friends with online status ·
+  admin panel · rate-limited public API with per-user keys · English, Finnish
+  and Czech UI
+- **Team:** [bgazur](#bgazur-1) (frontend) ·
+  [hiennguy](#hiennguy-1) (database and backend integration) ·
+  [lsurco-t](#lsurco-t-1) (authentication, authorization and public API) ·
+  [jvarila](#jvarila-1) (backend endpoints and infrastructure)
+- **Run it:** copy `src/.env.example` to `src/.env`, add Cloudinary and Google
+  OAuth keys, run `make` and open <https://localhost:8443>
+  ([details](#instructions))
+
 ## Description
 
 **Rise**: a recipe sharing platform, built as our full-stack web dev project at 42.
@@ -239,7 +258,7 @@ explicitly dismissed) before merging.
 
 ## Technical Stack
 
-- Frontend: React & Vite
+- Frontend: React + TypeScript & Vite
 - Backend: Golang, gin, pgx
 - Database: PostgreSQL
 - Reverse proxy: nginx
